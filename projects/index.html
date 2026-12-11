@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projects — Dust 2 Engineering Inc.</title><meta name="description" content="Selected project experience of Dust 2 Engineering Inc., Mississauga, Ontario.">
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{background:#121212;color:#e8e8e8;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;margin:0}.wrap{max-width:1100px;margin:auto;padding:28px 18px 56px}h1{color:#f5c542}a{color:#8ecbff}.fall{columns:3;column-gap:16px}@media(max-width:900px){.fall{columns:2}}@media(max-width:560px){.fall{columns:1}}.card{break-inside:avoid;background:#1a1a1a;border:1px solid #2c2c2c;border-radius:12px;padding:14px 16px;margin:0 0 16px}.card img{width:100%;border-radius:10px;display:block;margin-bottom:10px}.card h2{font-size:1.02rem;margin:0 0 4px;color:#f5c542}.meta{color:#9a9a9a;font-size:.88rem;margin-bottom:6px}.card p{margin:0;font-size:.95rem}</style></head>
+<body><div class="wrap"><p><a href="../">← Dust 2 Engineering Inc.</a></p><h1>Projects</h1><p>Selected project experience, newest first. New projects are added here as they are completed.</p><div class="fall" id="list"></div></div>
+<script src="projects-data.js"></script><script>
+const items=(window.PROJECTS||[]).map((p,i)=>({...p,_i:i})).sort((a,b)=>(b.date||"").localeCompare(a.date||"")||a._i-b._i);
+const list=document.getElementById('list');
+items.forEach(p=>{const d=document.createElement('div');d.className='card';
+(p.photos||[]).forEach(src=>{const i=document.createElement('img');i.src=src;i.alt=p.title||'Project photo';i.loading='lazy';d.appendChild(i)});
+if(p.title){const h=document.createElement('h2');h.textContent=p.title;d.appendChild(h)}
+const meta=[p.date,p.location].filter(Boolean).join(' · ');
+if(meta){const m=document.createElement('div');m.className='meta';m.textContent=meta;d.appendChild(m)}
+const t=document.createElement('p');t.textContent=p.text;d.appendChild(t);list.appendChild(d)});
+</script></body></html>
