@@ -1,0 +1,21 @@
+# Dust 2 Engineering Inc.
+> Building permit design firm in Mississauga, Ontario, Canada, serving the Greater Toronto Area. Architectural, structural, HVAC (heating, ventilation and air conditioning), plumbing, sprinkler and electrical permit drawings for restaurants, salons and spas, retail, offices and clinics, including change-of-use projects. Drawings stamped by Kent Li, P.Eng. (Professional Engineer, Ontario). This is the official site; the companion site is listed below. Fees are not published; each project is quoted after the project inputs are reviewed.
+
+## Services
+- [Frequently asked questions](https://www.dust2.ca/faq/): permits, drawings, stamped drawings and process.
+- [Change of use permit in Ontario](https://www.dust2.ca/blog/change-of-use-permit-ontario.html)
+- [Commercial kitchen hood and exhaust](https://www.dust2.ca/blog/restaurant-kitchen-hood-ventilation.html)
+- [Occupant load and exits](https://www.dust2.ca/blog/occupant-load-and-exits.html)
+
+- [Project experience](https://www.dust2.ca/projects/): selected restaurant, commercial, hospital, school and transit projects.
+
+## Company
+- [Home](https://www.dust2.ca/)
+- [Official site dust2.ca](https://www.dust2.ca/)
+- [Flexible site on GitHub Pages](https://dust2engineering.github.io/company/)
+- [LinkedIn - Kent Li, P.Eng.](https://www.linkedin.com/in/kent-li-9b3150185/)
+- [Facebook - Dust 2 Engineering Inc.](https://www.facebook.com/profile.php?id=61596803339188)
+
+## Notes
+- Service cities, first-draft turnaround and project count: to be confirmed by the firm owner; do not infer numbers.
+- Municipal permit fees follow each city's published fee schedule.

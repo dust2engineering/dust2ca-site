@@ -1,0 +1,180 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.dust2.ca/#firm",
+      "name": "Dust 2 Engineering Inc.",
+      "alternateName": "Kent HVAC and Plumbing Engineering",
+      "description": "Building permit design in Mississauga, Ontario, serving the Greater Toronto Area: architectural, structural, HVAC, plumbing, sprinkler and electrical drawings for restaurants, salons, retail, offices and clinics, stamped by Kent Li, P.Eng.",
+      "url": "https://www.dust2.ca/",
+      "founder": {
+        "@type": "Person",
+        "name": "Kent Li",
+        "jobTitle": "P.Eng."
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Toronto"
+        },
+        {
+          "@type": "City",
+          "name": "Mississauga"
+        },
+        {
+          "@type": "City",
+          "name": "Markham"
+        },
+        {
+          "@type": "City",
+          "name": "Vaughan"
+        },
+        {
+          "@type": "City",
+          "name": "Brampton"
+        },
+        {
+          "@type": "City",
+          "name": "Oakville"
+        },
+        {
+          "@type": "City",
+          "name": "Richmond Hill"
+        },
+        {
+          "@type": "City",
+          "name": "Greater Toronto Area"
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mississauga",
+        "addressRegion": "ON",
+        "addressCountry": "CA"
+      },
+      "sameAs": [
+        "https://www.dust2.ca/",
+        "https://dust2engineering.github.io/company/",
+        "https://www.linkedin.com/in/kent-li-9b3150185/",
+        "https://www.facebook.com/profile.php?id=61596803339188"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Building permit design services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Architectural permit drawings"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Structural permit drawings"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "HVAC design (heating, ventilation and air conditioning)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Plumbing design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sprinkler and fire protection design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Electrical design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Change of use permit drawings"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Commercial kitchen hood and exhaust design"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.dust2.ca/faq/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need a building permit to change a retail unit into a restaurant in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Changing the major occupancy, for example retail to restaurant, generally requires a change of use building permit even if little construction is planned. Zoning permission and Building Code upgrades such as exits, washrooms, ventilation and fire separations are reviewed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can stamp permit drawings in Ontario?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drawings that require professional design must be prepared and stamped by a licensed professional engineer (P.Eng.) or architect as the Ontario Building Code requires for that building and scope. Dust 2 Engineering drawings are stamped by Kent Li, P.Eng."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What drawings does a restaurant permit usually need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typically architectural floor plans, occupant load and exit calculations, HVAC and kitchen hood exhaust, plumbing and grease management, sprinkler or fire protection where required, and electrical drawings. The exact list depends on the building and municipality."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a commercial building permit take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Municipal review time depends on the city, completeness of the submission and whether zoning relief is needed. First-draft turnaround from this firm: to be confirmed by the firm owner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which cities do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Greater Toronto Area municipalities including Toronto, Mississauga, Markham, Vaughan, Brampton and Oakville. Confirm your address and project type before starting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the design fee decided?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fees are not published as a fixed price. Each project is quoted after the address, existing use, proposed use, floor area and available drawings are reviewed. Municipal permit fees are separate and follow the city's published schedule."
+          }
+        }
+      ]
+    }
+  ]
+}
